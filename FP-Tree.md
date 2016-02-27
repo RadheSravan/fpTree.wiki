@@ -15,4 +15,4 @@ This project consists of a total of 5 files :
 2. utils.c - Contains the code for merge sort implementation used during sorting of the items in a transaction based on their support.
 3. header.h - Compilation of the various header files in C and the prototypes of the methods used in the above mentioned source files.
 4. MakeFile - Required to compile both the dependent source files.
-5. transactions.txt - A text file consisting of 2500 transactions with 15 items.
+5. transactions.txt - A text file consisting of 6 transactions with 5 items as mentioned in https://en.wikibooks.org/wiki/Data_Mining_Algorithms_In_R/Frequent_Pattern_Mining/The_FP-Growth_Algorithm.
